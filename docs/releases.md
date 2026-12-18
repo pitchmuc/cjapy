@@ -18,6 +18,8 @@ The changes have been tracked starting version 0.1.0
 * Fix `updateDateRange` in `RequestCreator` when the request has no date range yet.
 * Fix `to_csv` and `to_json` in `Workspace` class.
 * Packaging: the `pathlib`, `pathlib2` and `pytest` packages are no longer installed with cjapy. `pytest` moves to the `test` extra. Python 3.10 or later is required.
+Patch: 
+* Fixing the workspace manager requirement
 
 ## 0.3.1
 * Packaging only: fix the dependency on the `deprecation` package and remove the `PyJWT` package (see 0.3.0 patch notes).
